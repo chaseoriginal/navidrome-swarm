@@ -1,6 +1,6 @@
 services:
   navidrome:
-    image: deluan/navidrome:latest@sha256:3df0fca81d2b81d3ccff31ab654dff091f87925aaf88ff1724fc4a6baed2e04f
+    image: deluan/navidrome:0.66.0
     ports:
     - target: 4533
       published: 4533
